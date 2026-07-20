@@ -38,7 +38,19 @@ class ACTX:
                 "runtime": res.get('runtime', 0),
                 "director": director,
                 "writer": writer,
-                "rating": round(res.get('vote_average', 0), 1)
+                "rating": round(res.get('vote_average', 0), 1),
+                "production_countries": [country.get('name') for country in res.get('production_countries', []) if country.get('name')],
+                "production_companies": [company.get('name') for company in res.get('production_companies', []) if company.get('name')],
+                "cast": [
+                    {
+                        "id": member.get('id'),
+                        "name": member.get('name'),
+                        "image": f"{self.IMAGE_BASE_URL}{member.get('profile_path')}" if member.get('profile_path') else None,
+                        "role": member.get('character', 'N/A')
+                    }
+                    for member in res.get('credits', {}).get('cast', [])
+                    if member.get('name')
+                ]
             }
 
             self.movie_detail_cache[movie_id] = details

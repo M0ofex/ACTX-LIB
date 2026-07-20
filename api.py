@@ -1,7 +1,8 @@
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, redirect
 from flask_cors import CORS 
 from engine import ACTX
 from MZ_SZ import MediaEngine # Ensure the file is named MZ_SZ.py
+import requests
 
 app = Flask(__name__)
 CORS(app) 
@@ -52,6 +53,22 @@ def universal_search():
 def get_movie_info(movie_id):
     details = engine.get_movie_details(movie_id)
     return jsonify(details), 200
+
+@app.route('/api/person/<int:person_id>/imdb', methods=['GET'])
+def get_person_imdb(person_id):
+    try:
+        response = requests.get(
+            f"{engine.BASE_URL}/person/{person_id}/external_ids",
+            params={"api_key": engine.api_key}
+        ).json()
+
+        imdb_id = response.get('imdb_id')
+        if imdb_id:
+            return redirect(f"https://www.imdb.com/name/{imdb_id}/", code=302)
+
+        return jsonify({"error": "IMDb profile not available"}), 404
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
 
 # CRITICAL: This block must be at the very end
 if __name__ == "__main__":

@@ -4,6 +4,60 @@ import CONFIG from './config.js';
 const API_BASE_URL = CONFIG.API_BASE_URL;
 let searchHistory = JSON.parse(localStorage.getItem('actx_history') || '[]');
 let worksData = [];
+let currentCastList = [];
+let castExpanded = false;
+
+function formatList(values) {
+    if (!Array.isArray(values) || values.length === 0) {
+        return 'N/A';
+    }
+
+    return values.filter(Boolean).join(', ');
+}
+
+function getAnalyticsTitle(type) {
+    if (type === 'movie') {
+        return 'Movie Analytics';
+    }
+
+    if (type === 'tv') {
+        return 'TV Show Analytics';
+    }
+
+    return 'Series Analytics';
+}
+
+function formatDisplayDate(dateValue) {
+    if (!dateValue) {
+        return 'TBA';
+    }
+
+    const parsedDate = new Date(dateValue);
+    if (Number.isNaN(parsedDate.getTime())) {
+        return dateValue;
+    }
+
+    return new Intl.DateTimeFormat('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric'
+    }).format(parsedDate);
+}
+
+function renderCast(castList) {
+    const castGrid = document.getElementById('castGrid');
+    const castToggle = document.getElementById('castToggle');
+    castGrid.style.display = 'none';
+    castToggle.innerHTML = '<i class="fas fa-user-friends"></i> Show Cast';
+    castExpanded = false;
+    currentCastList = Array.isArray(castList) ? castList : [];
+
+    if (currentCastList.length > 0) {
+        castToggle.style.display = 'inline-block';
+    } else {
+        castToggle.style.display = 'none';
+    }
+}
 
 function renderHistory() {
     document.getElementById('history').innerHTML = searchHistory.map(name => `
@@ -93,6 +147,8 @@ function renderPerson(data) {
     document.getElementById('detailPanel').style.display = 'none';
     document.getElementById('crewToggle').style.display = 'none';
     document.getElementById('crewGrid').style.display = 'none';
+    document.getElementById('castToggle').style.display = 'none';
+    document.getElementById('castGrid').style.display = 'none';
     setupHorizontalScroll();
 }
 
@@ -104,14 +160,15 @@ function renderMedia(data, type) {
     const releaseDateObj = new Date(data.release_date);
     const isReleased = data.status === "Released" || releaseDateObj <= new Date();
     const releaseLabel = isReleased ? "Released:" : "Expected:";
+    const formattedReleaseDate = formatDisplayDate(data.release_date);
     
-    document.getElementById('p-bio').innerHTML = `<b>${releaseLabel}</b> ${data.release_date || 'TBA'}<br>Genres: ${data.genres.join(', ')}`;
+    document.getElementById('p-bio').innerHTML = `<b>${releaseLabel}</b> ${formattedReleaseDate}<br>Genres: ${data.genres.join(', ')}`;
     document.getElementById('section-title').innerText = "OVERVIEW";
     document.getElementById('p-works').innerHTML = `<p class="overview-text">${data.overview.trim()}</p>`;
     
     const panel = document.getElementById('detailPanel');
     panel.style.display = 'block';
-    document.getElementById('m-title').innerText = type === 'movie' ? "Movie Analytics" : "Series Analytics";
+    document.getElementById('m-title').innerText = getAnalyticsTitle(type);
     
     document.getElementById('lbl-1').innerHTML = type === 'movie' ? 
         '<i class="fas fa-video"></i> Director:' : 
@@ -139,8 +196,53 @@ function renderMedia(data, type) {
 
     document.getElementById('m-rate').innerText = data.rating;
     document.getElementById('m-writ').innerText = data.writer || "N/A";
+    document.getElementById('m-country').innerText = formatList(data.production_countries);
+    document.getElementById('m-company').innerText = formatList(data.production_companies);
 
+    renderCast(data.cast);
     renderCrew(data.crew);
+}
+
+function toggleCast() {
+    const grid = document.getElementById('castGrid');
+    const btn = document.getElementById('castToggle');
+    if (grid.style.display === 'none' || grid.style.display === '') {
+        grid.style.display = 'grid';
+        castExpanded = true;
+        grid.innerHTML = currentCastList.map(member => `
+            <a class="cast-item" href="${API_BASE_URL}/api/person/${member.id}/imdb" target="_blank" rel="noopener noreferrer" title="Open IMDb profile">
+                <img class="cast-photo" src="${member.image || 'https://via.placeholder.com/120x170/1e293b/94a3b8?text=No+Photo'}" alt="${member.name}">
+                <span class="cast-name">${member.name}</span>
+                <span class="cast-role">${member.role || 'N/A'}</span>
+                <span class="cast-cta">IMDb profile</span>
+            </a>
+        `).join('');
+        btn.innerHTML = '<i class="fas fa-user-friends"></i> Hide Cast';
+    } else {
+        grid.style.display = 'none';
+        castExpanded = false;
+        btn.innerHTML = '<i class="fas fa-user-friends"></i> Show Cast';
+    }
+}
+
+function toggleCastMore() {
+    const grid = document.getElementById('castGrid');
+    const btn = document.getElementById('castMoreToggle');
+
+    castExpanded = !castExpanded;
+    const renderList = castExpanded ? currentCastList : currentCastList.slice(0, CAST_PREVIEW_COUNT);
+
+    grid.innerHTML = renderList.map(member => `
+        <div class="cast-item">
+            <img class="cast-photo" src="${member.image || 'https://via.placeholder.com/120x170/1e293b/94a3b8?text=No+Photo'}" alt="${member.name}">
+            <span class="cast-name">${member.name}</span>
+            <span class="cast-role">${member.role || 'N/A'}</span>
+        </div>
+    `).join('');
+
+    btn.innerHTML = castExpanded
+        ? '<i class="fas fa-chevron-up"></i> Less'
+        : '<i class="fas fa-chevron-down"></i> More Cast';
 }
 
 function toggleCrew() {
@@ -199,7 +301,7 @@ async function showDetail(index, element) {
     const movieDateObj = new Date(m.release);
     const isReleased = m.release && movieDateObj <= new Date();
     document.getElementById('lbl-2').innerHTML = `<i class="fas fa-info-circle"></i> ${isReleased ? "Released:" : "Expected:"}`;
-    document.getElementById('m-rel').innerText = m.release || 'TBA';
+    document.getElementById('m-rel').innerText = formatDisplayDate(m.release);
 
     try {
         const res = await fetch(`${API_BASE_URL}/api/movie/${m.id}`);
@@ -208,6 +310,9 @@ async function showDetail(index, element) {
         document.getElementById('m-dur').innerText = `${extra.runtime || 0} min`;
         document.getElementById('m-rate').innerText = extra.rating || '0';
         document.getElementById('m-writ').innerText = extra.writer || 'N/A';
+        document.getElementById('m-country').innerText = formatList(extra.production_countries);
+        document.getElementById('m-company').innerText = formatList(extra.production_companies);
+        renderCast(extra.cast);
         grid.style.opacity = '1';
         renderCrew(extra.crew);
     } catch(e) { console.error("Metadata retrieval failed"); }
@@ -224,6 +329,18 @@ function setupHorizontalScroll() {
     }, { passive: false });
 }
 
+function setupCastScroll() {
+    const castGrid = document.getElementById('castGrid');
+    if (!castGrid) return;
+
+    castGrid.addEventListener('wheel', (e) => {
+        if (e.deltaY !== 0) {
+            e.preventDefault();
+            castGrid.scrollLeft += e.deltaY;
+        }
+    }, { passive: false });
+}
+
 document.getElementById('actorInput').addEventListener('keypress', function(e) {
     if (e.key === 'Enter') {
         fetchData();
@@ -231,3 +348,10 @@ document.getElementById('actorInput').addEventListener('keypress', function(e) {
 });
 
 renderHistory();
+setupCastScroll();
+
+window.autoSearch = autoSearch;
+window.fetchData = fetchData;
+window.showDetail = showDetail;
+window.toggleCrew = toggleCrew;
+window.toggleCast = toggleCast;

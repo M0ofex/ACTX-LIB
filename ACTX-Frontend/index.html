@@ -48,7 +48,14 @@
                     <div><span class="label" id="lbl-4"><i class="fas fa-money-bill-wave"></i> Budget:</span> <span id="m-dur"></span></div>
                     <div><span class="label" id="lbl-5"><i class="fas fa-star"></i> Rating:</span> <span id="m-rate"></span>/10</div>
                     <div><span class="label" id="lbl-6"><i class="fas fa-pen-nib"></i> Writer:</span> <span id="m-writ"></span></div>
+                    <div><span class="label" id="lbl-7"><i class="fas fa-location-dot"></i> Countries:</span> <span id="m-country"></span></div>
+                    <div><span class="label" id="lbl-8"><i class="fas fa-building"></i> Production:</span> <span id="m-company"></span></div>
                 </div>
+                <div class="section-subtitle">Starring</div>
+                <button id="castToggle" class="crew-toggle-btn" onclick="toggleCast()" style="display: none;">
+                    <i class="fas fa-user-friends"></i> Show Cast
+                </button>
+                <div id="castGrid" class="crew-grid"></div>
                 <!-- Crew Toggle Section -->
                 <button id="crewToggle" class="crew-toggle-btn" onclick="toggleCrew()" style="display: none;">
                     <i class="fas fa-users"></i> Show Crew

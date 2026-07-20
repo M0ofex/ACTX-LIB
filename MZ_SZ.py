@@ -54,7 +54,9 @@ class MediaEngine:
             ).json()
 
             # 3. Structural Data Mapping
-            crew = full_res.get(extra_path, {}).get('crew', [])
+            credits_block = full_res.get(extra_path, {})
+            crew = credits_block.get('crew', [])
+            cast = credits_block.get('cast', [])
             
             data = {
                 "id": entity_id,
@@ -71,6 +73,18 @@ class MediaEngine:
                 # --- NEW DATA FIELDS ---
                 "budget": full_res.get('budget', 0), # Budget for movies
                 "writer": next((c['name'] for c in crew if c['job'] in ['Writer', 'Screenplay', 'Author']), 'N/A'),
+                "production_countries": [country.get('name') for country in full_res.get('production_countries', []) if country.get('name')],
+                "production_companies": [company.get('name') for company in full_res.get('production_companies', []) if company.get('name')],
+                "cast": [
+                    {
+                        "id": member.get('id'),
+                        "name": member.get('name'),
+                        "image": f"{self.IMAGE_BASE_URL}{member.get('profile_path')}" if member.get('profile_path') else None,
+                        "role": member.get('character') or next((role.get('character') for role in member.get('roles', []) if role.get('character')), 'N/A')
+                    }
+                    for member in cast
+                    if member.get('name')
+                ],
                 # -----------------------
                 
                 "imdb_url": f"https://www.imdb.com/title/{full_res.get('external_ids', {}).get('imdb_id')}/" 
