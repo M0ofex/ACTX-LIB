@@ -11,24 +11,31 @@ class ACTX:
     """
     BASE_URL = "https://api.themoviedb.org/3"
     IMAGE_BASE_URL = "https://image.tmdb.org/t/p/w500"
+    REQUEST_TIMEOUT = 6
 
     def __init__(self):
         self.api_key = os.getenv("TMDB_API_KEY")
         if not self.api_key:
             raise ValueError("[-] System Configuration Error: TMDB_API_KEY missing in .env")
         
+        self.session = requests.Session()
         self.person_cache = {} 
         self.movie_detail_cache = {} 
+
+    def _get_json(self, url, params):
+        response = self.session.get(url, params=params, timeout=self.REQUEST_TIMEOUT)
+        response.raise_for_status()
+        return response.json()
 
     def get_movie_details(self, movie_id):
         if movie_id in self.movie_detail_cache:
             return self.movie_detail_cache[movie_id]
 
         try:
-            res = requests.get(
+            res = self._get_json(
                 f"{self.BASE_URL}/movie/{movie_id}",
-                params={"api_key": self.api_key, "append_to_response": "credits"}
-            ).json()
+                {"api_key": self.api_key, "append_to_response": "credits"}
+            )
             
             crew = res.get('credits', {}).get('crew', [])
             director = next((m['name'] for m in crew if m['job'] == 'Director'), 'N/A')
@@ -65,7 +72,7 @@ class ACTX:
 
         try:
             search_params = {"api_key": self.api_key, "query": name, "include_adult": "false"}
-            search_res = requests.get(f"{self.BASE_URL}/search/person", params=search_params).json()
+            search_res = self._get_json(f"{self.BASE_URL}/search/person", search_params)
             
             results = search_res.get('results', [])
             if not results: return None
@@ -73,8 +80,8 @@ class ACTX:
             results.sort(key=lambda x: x.get('popularity', 0), reverse=True)
             person_id = results[0]['id']
 
-            ext_res = requests.get(f"{self.BASE_URL}/person/{person_id}/external_ids", params={"api_key": self.api_key}).json()
-            full_data = requests.get(f"{self.BASE_URL}/person/{person_id}", params={"api_key": self.api_key, "append_to_response": "movie_credits"}).json()
+            ext_res = self._get_json(f"{self.BASE_URL}/person/{person_id}/external_ids", {"api_key": self.api_key})
+            full_data = self._get_json(f"{self.BASE_URL}/person/{person_id}", {"api_key": self.api_key, "append_to_response": "movie_credits"})
 
             cast = full_data.get('movie_credits', {}).get('cast', [])
             crew = full_data.get('movie_credits', {}).get('crew', [])

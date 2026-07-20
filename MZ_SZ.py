@@ -11,14 +11,21 @@ class MediaEngine:
     """
     BASE_URL = "https://api.themoviedb.org/3"
     IMAGE_BASE_URL = "https://image.tmdb.org/t/p/w500"
+    REQUEST_TIMEOUT = 6
 
     def __init__(self):
         self.api_key = os.getenv("TMDB_API_KEY")
+        self.session = requests.Session()
         # Multi-layer Cache for Media Entities
         self.media_cache = {
             "movie": {},
             "tv": {}
         }
+
+    def _get_json(self, url, params):
+        response = self.session.get(url, params=params, timeout=self.REQUEST_TIMEOUT)
+        response.raise_for_status()
+        return response.json()
 
     def search_media(self, query, media_type="movie"):
         """
@@ -36,7 +43,7 @@ class MediaEngine:
                 "include_adult": "false",
                 "language": "en-US"
             }
-            res = requests.get(f"{self.BASE_URL}/search/{media_type}", params=params).json()
+            res = self._get_json(f"{self.BASE_URL}/search/{media_type}", params)
             
             results = res.get('results', [])
             if not results:
@@ -48,10 +55,10 @@ class MediaEngine:
 
             # 2. Deep Metadata Retrieval
             extra_path = "aggregate_credits" if media_type == "tv" else "credits"
-            full_res = requests.get(
+            full_res = self._get_json(
                 f"{self.BASE_URL}/{media_type}/{entity_id}",
-                params={"api_key": self.api_key, "append_to_response": f"{extra_path},external_ids"}
-            ).json()
+                {"api_key": self.api_key, "append_to_response": f"{extra_path},external_ids"}
+            )
 
             # 3. Structural Data Mapping
             credits_block = full_res.get(extra_path, {})

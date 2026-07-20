@@ -37,18 +37,55 @@ body {
 }
 
 .main-title { font-weight: 300; text-align: center; margin-bottom: 2rem; letter-spacing: 2px; }
-.search-box { display: flex; gap: 12px; margin-bottom: 1rem; }
+.search-box {
+    display: flex;
+    gap: 0;
+    margin-bottom: 1rem;
+    align-items: stretch;
+}
 
 input {
     flex: 1; background: rgba(0,0,0,0.2); border: 1px solid var(--border);
-    padding: 14px 20px; border-radius: 14px; color: white; outline: none;
+    padding: 14px 20px; border-radius: 14px 0 0 14px; border-right: none; color: white; outline: none;
     transition: 0.3s;
 }
 input:focus { border-color: var(--accent); }
 
-button {
-    background: var(--accent); color: #000; border: none;
-    padding: 0 25px; border-radius: 14px; font-weight: 700; cursor: pointer;
+.search-btn {
+    background: #2b313a; color: #f1f5f9; border: none;
+    width: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 14px 14px 0;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 0;
+    border-left: none;
+    box-shadow: none;
+}
+
+.search-btn:hover {
+    background: #3a424d;
+}
+
+.search-btn i {
+    font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+    .search-box {
+        gap: 0;
+    }
+
+    input {
+        padding: 13px 14px;
+    }
+
+    .search-btn {
+        width: 48px;
+    }
 }
 
 .history-list { display: flex; justify-content: center; gap: 8px; margin-bottom: 2rem; flex-wrap: wrap; }

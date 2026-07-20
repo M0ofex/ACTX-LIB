@@ -13,7 +13,9 @@
     <h1 class="main-title">ACTX ENGINE</h1>
     <div class="search-box">
         <input type="text" id="actorInput" placeholder="Search for Actors, Movies or Series...">
-        <button onclick="fetchData()">Find</button>
+        <button class="search-btn" onclick="fetchData()" aria-label="Find" title="Find">
+            <i class="fas fa-search"></i>
+        </button>
     </div>
     <div id="error-display" class="error-msg"></div>
     
