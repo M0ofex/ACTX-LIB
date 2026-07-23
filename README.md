@@ -23,6 +23,33 @@ cd ACTX-LIB
 pip install -r requirements.txt
 ```
 
+## ▶️ Run API
+
+```bash
+python api.py
+```
+
+The API exposes these endpoints:
+
+- `GET /docs` - Swagger UI documentation
+- `GET /api/openapi.json` - OpenAPI 3.0 specification
+- `GET /api/health` - service health check
+- `GET /api/meta` - API name, version, and endpoint list
+- `GET /api/search?name=...` - actor search
+- `GET /api/search/media?query=...&type=movie|tv` - media search
+- `GET /api/search/universal?query=...` - actor, movie, and TV lookup in one request
+- `GET /api/movie/<movie_id>` - movie metadata
+- `GET /api/person/<person_id>/imdb` - redirect to the actor's IMDb profile
+
+## 🔧 Environment
+
+Create a `.env` file based on `.env.example` and set:
+
+- `TMDB_API_KEY`
+- `PORT` - optional, defaults to `5000`
+- `HOST` - optional, defaults to `127.0.0.1`
+- `FLASK_DEBUG` - optional, set to `1` for local debugging
+
 ## 📋 Roadmap
 
 ```bash
@@ -30,3 +57,4 @@ pip install -r requirements.txt
 [ ] Unified Data Scheme: Standardizing data models across multiple sources (TMDB, IMDB, Wiki).
 [ ] Plugin Architecture: Enabling community-driven scrapers for niche databases.
 [ ] AI-Ready API: Optimizing data structures for seamless LLM grounding.
+```

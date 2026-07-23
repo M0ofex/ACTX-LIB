@@ -1,4 +1,6 @@
-from flask import Flask, request, jsonify, redirect
+import os
+
+from flask import Flask, request, jsonify, redirect, render_template_string
 from flask_cors import CORS 
 from engine import ACTX
 from MZ_SZ import MediaEngine # Ensure the file is named MZ_SZ.py
@@ -7,6 +9,131 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 app = Flask(__name__)
 CORS(app) 
+
+API_NAME = "ACTX API"
+API_VERSION = "1.0.0"
+
+
+def build_openapi_spec():
+    return {
+        "openapi": "3.0.3",
+        "info": {
+            "title": API_NAME,
+            "version": API_VERSION,
+            "description": "Movie and actor intelligence API powered by TMDb."
+        },
+        "servers": [
+            {"url": "/", "description": "Local server"}
+        ],
+        "paths": {
+            "/api/health": {
+                "get": {
+                    "summary": "Health check",
+                    "responses": {
+                        "200": {"description": "Service is healthy"}
+                    }
+                }
+            },
+            "/api/meta": {
+                "get": {
+                    "summary": "API metadata",
+                    "responses": {
+                        "200": {"description": "API metadata and endpoints"}
+                    }
+                }
+            },
+            "/api/search": {
+                "get": {
+                    "summary": "Search an actor by name",
+                    "parameters": [
+                        {
+                            "name": "name",
+                            "in": "query",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "Actor found"},
+                        "400": {"description": "Missing name parameter"}
+                    }
+                }
+            },
+            "/api/search/media": {
+                "get": {
+                    "summary": "Search movie or TV by query",
+                    "parameters": [
+                        {
+                            "name": "query",
+                            "in": "query",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        },
+                        {
+                            "name": "type",
+                            "in": "query",
+                            "required": True,
+                            "schema": {"type": "string", "enum": ["movie", "tv"]}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "Media found"},
+                        "400": {"description": "Missing parameters"}
+                    }
+                }
+            },
+            "/api/search/universal": {
+                "get": {
+                    "summary": "Search person, movie, and TV in one call",
+                    "parameters": [
+                        {
+                            "name": "query",
+                            "in": "query",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "Aggregated search results"},
+                        "400": {"description": "Missing query"}
+                    }
+                }
+            },
+            "/api/movie/{movie_id}": {
+                "get": {
+                    "summary": "Get movie metadata",
+                    "parameters": [
+                        {
+                            "name": "movie_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "integer"}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "Movie details"}
+                    }
+                }
+            },
+            "/api/person/{person_id}/imdb": {
+                "get": {
+                    "summary": "Redirect to IMDb profile for a person",
+                    "parameters": [
+                        {
+                            "name": "person_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "integer"}
+                        }
+                    ],
+                    "responses": {
+                        "302": {"description": "Redirect to IMDb"},
+                        "404": {"description": "IMDb profile not available"}
+                    }
+                }
+            }
+        }
+    }
 
 # Initializing global engine instances for caching
 engine = ACTX()
@@ -22,6 +149,71 @@ def web_search():
     if result:
         return jsonify(result), 200
     return jsonify({"error": "Not found"}), 404
+
+@app.route('/api/health', methods=['GET'])
+def health_check():
+    return jsonify({
+        "status": "ok",
+        "name": API_NAME,
+        "version": API_VERSION
+    }), 200
+
+@app.route('/api/meta', methods=['GET'])
+def api_meta():
+    return jsonify({
+        "name": API_NAME,
+        "version": API_VERSION,
+        "endpoints": [
+            "/api/health",
+            "/api/meta",
+            "/api/search",
+            "/api/search/media",
+            "/api/search/universal",
+            "/api/movie/<movie_id>",
+            "/api/person/<person_id>/imdb"
+        ]
+    }), 200
+
+@app.route('/api/openapi.json', methods=['GET'])
+def openapi_json():
+        return jsonify(build_openapi_spec()), 200
+
+
+@app.route('/docs', methods=['GET'])
+def docs_page():
+        return render_template_string(
+                """
+                <!doctype html>
+                <html lang="en">
+                <head>
+                    <meta charset="utf-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <title>{{ api_name }} Docs</title>
+                    <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
+                    <style>
+                        body { margin: 0; background: #0f172a; }
+                        .topbar { display:none; }
+                    </style>
+                </head>
+                <body>
+                    <div id="swagger-ui"></div>
+                    <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+                    <script>
+                        window.onload = () => {
+                            window.ui = SwaggerUIBundle({
+                                url: '/api/openapi.json',
+                                dom_id: '#swagger-ui',
+                                deepLinking: true,
+                                presets: [SwaggerUIBundle.presets.apis],
+                                layout: 'BaseLayout'
+                            });
+                        };
+                    </script>
+                </body>
+                </html>
+                """,
+                api_name=API_NAME,
+        )
 
 @app.route('/api/search/media', methods=['GET'])
 def web_media_search():
@@ -85,4 +277,6 @@ def get_person_imdb(person_id):
 
 # CRITICAL: This block must be at the very end
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    port = int(os.getenv("PORT", "5000"))
+    debug = os.getenv("FLASK_DEBUG", "0") == "1"
+    app.run(debug=debug, port=port, host=os.getenv("HOST", "127.0.0.1"))
