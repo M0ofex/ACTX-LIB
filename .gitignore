@@ -237,3 +237,13 @@ build/
 ACTX-Frontend/config.js
 __pycache__/
 .venv/
+*.db
+node_modules/
+.env.*
+!.env.example
+.dev.vars
+.actx_cache/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm

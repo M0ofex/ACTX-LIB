@@ -1,0 +1,1646 @@
+{
+  "phase": "7.3",
+  "audited_count": 64,
+  "records": [
+    {
+      "case_id": "SP-01",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Christopher Nolan",
+      "identifier": "nm0634240",
+      "work_title": "Interstellar",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0634240/",
+        "http://www.sinemalar.com/film/9845/interstellar",
+        "http://www.filmaffinity.com/es/film704416.html",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html",
+        "http://www.mafab.hu/movies/interstellar-102005.html",
+        "http://www.imdb.com/title/tt0816692/",
+        "http://www.bbfc.co.uk/releases/interstellar-film",
+        "https://www.siamzone.com/movie/m/7405"
+      ],
+      "inspected_url": "https://www.sinemalar.com/film/9845/interstellar",
+      "source_publisher": "www.sinemalar.com",
+      "source_tier": "secondary_database",
+      "page_title": "Yıldızlararası (Interstellar, 2014) – Konusu ve Fragmanı | Sinemalar.com",
+      "supporting_excerpt": "arihi: 07 Kasım 2014 Yeniden Vizyona Girdiği Tarih: 25 Nisan 2025 Yönetmen: Christopher Nolan Senarist: Jonathan Nolan , Christopher Nolan , Jonathan Nolan Yapımcı: Christopher Nolan , Lynda Obst , Emma Thomas , Kip Thorne , Jordan Goldberg",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-02",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Bong Joon-ho",
+      "identifier": "nm0094435",
+      "work_title": "Parasite",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0094435/",
+        "https://www.bbfc.co.uk/release/parasite-q29sbgvjdglvbjpwwc00otg4ndq"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/parasite-q29sbgvjdglvbjpwwc00otg4ndq",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "stry Parasite strong bloody violence, language, sex, sex references Director(s) Bong Joon-ho Production year 2019 Genre(s) Comedy, Thriller Approx. running minutes 132m Cast Song Kang-ho, Chang Hyae-jin, Choi Woo-shik, Park So-dam, Lee Sun-",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-03",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Tom Hardy",
+      "identifier": "nm0362766",
+      "work_title": "Inception",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0362766/",
+        "https://www.imdb.com/title/tt1375666/",
+        "https://www.siamzone.com/movie/m/5815",
+        "http://www.cinematografo.it/cinedatabase/film/inception/52221/",
+        "http://www.imdb.com/title/tt1375666/fullcredits",
+        "http://decine21.com/Peliculas/Origen-18166",
+        "http://www.fandango.com/inception_126406/plotsummary"
+      ],
+      "inspected_url": "https://www.siamzone.com/movie/m/5815",
+      "source_publisher": "www.siamzone.com",
+      "source_tier": "secondary_database",
+      "page_title": "Inception",
+      "supporting_excerpt": "e Postlethwaite ... Maurice Fischer Michael Caine ... Miles Lukas Haas ... Nash Tom Hardy ... Eames Dileep Rao ... Yusuf Tom Berenger ... Browning Marion Cotillard ... Mal Lee Tai-Li ... Tadashi ประเภท Mystery / Sci-Fi / Thriller ความยาว 14",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-04",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Aaron Sorkin",
+      "identifier": "nm0815070",
+      "work_title": "The Social Network",
+      "expected_roles": [
+        "Writer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0815070/",
+        "https://www.imdb.com/title/tt1285016/",
+        "https://aaspeechesdb.oscars.org/link/083-23/"
+      ],
+      "inspected_url": "https://aaspeechesdb.oscars.org/link/083-23/",
+      "source_publisher": "aaspeechesdb.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "Academy Awards Acceptance Speeches - Search Results | Margaret Herrick Library | Academy of Motion Picture Arts & Sciences",
+      "supporting_excerpt": "iting (Adapted Screenplay) Film Title: The Social Network Winner: Screenplay by Aaron Sorkin Presenter: Josh Brolin, Javier Bardem Date & Venue: February 27, 2011; Kodak Theatre AARON SORKIN: Thank you. It's impossible to describe what it f",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-07",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Martin Scorsese",
+      "identifier": "nm0000217",
+      "work_title": "Goodfellas",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000217/",
+        "https://www.imdb.com/title/tt0099685/",
+        "https://www.bbfc.co.uk/release/goodfellas-q29sbgvjdglvbjpwwc0yodu5oty"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/goodfellas-q29sbgvjdglvbjpwwc0yodu5oty",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "st About News Parents Education Industry Goodfellas strong violence Director(s) Martin Scorsese Production year 1990 Release date 24/07/2020 Genre(s) Drama, Crime Approx. running minutes 146m Posters powered by IMDb Goodfellas strong violen",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-08",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Quentin Tarantino",
+      "identifier": "nm0000233",
+      "work_title": "Pulp Fiction",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000233/",
+        "https://www.imdb.com/title/tt0110912/",
+        "https://www.festival-cannes.com/f/pulp-fiction/"
+      ],
+      "inspected_url": "https://www.festival-cannes.com/f/pulp-fiction/",
+      "source_publisher": "www.festival-cannes.com",
+      "source_tier": "primary_official",
+      "page_title": "PULP FICTION - Festival de Cannes",
+      "supporting_excerpt": "Espace Presse Cacher la recherche Afficher la navigation Recherche PULP FICTION Quentin TARANTINO 1994 En Compétition Longs Métrages Palme d'or 1994 La première histoire parle de deux voyous qui essaient d’empêcher la copine de leur patron ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-09",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Meryl Streep",
+      "identifier": "nm0000658",
+      "work_title": "The Devil Wears Prada",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000658/",
+        "https://www.imdb.com/title/tt0458352/",
+        "http://www.metacritic.com/movie/the-devil-wears-prada",
+        "http://www.film-o-holic.com/dvd-arvostelut/paholainen-pukeutuu-pradaan",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=61445.html",
+        "http://www.fotogramas.es/Peliculas/El-diablo-viste-de-Prada",
+        "https://www.siamzone.com/movie/m/4088",
+        "http://www.imdb.com/title/tt0458352/fullcredits",
+        "http://stopklatka.pl/film/diabel-ubiera-sie-u-prady",
+        "http://www.interfilmes.com/filme_16549_O.Diabo.Veste.Prada-(The.Devil.Wears.Prada).html"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/the-devil-wears-prada/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Devil Wears Prada Reviews - Metacritic",
+      "supporting_excerpt": "PN Get 3 Extra months free $6.67/mth Top Cast View All Anne Hathaway Andy Sachs Meryl Streep Miranda Priestly Adrian Grenier Nate Emily Blunt Emily Stanley Tucci Nigel Simon Baker Christian Thompson Tracie Thoms Lily Rich Sommer Doug Daniel",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-11",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Denzel Washington",
+      "identifier": "nm0000243",
+      "work_title": "Training Day",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000243/",
+        "https://www.imdb.com/title/tt0139654/",
+        "https://aaspeechesdb.oscars.org/link/074-1/"
+      ],
+      "inspected_url": "https://aaspeechesdb.oscars.org/link/074-1/",
+      "source_publisher": "aaspeechesdb.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "Academy Awards Acceptance Speeches - Search Results | Margaret Herrick Library | Academy of Motion Picture Arts & Sciences",
+      "supporting_excerpt": "ademy Awards Category: Actor in a Leading Role Film Title: Training Day Winner: Denzel Washington Presenter: Julia Roberts Date & Venue: March 24, 2002; Kodak Theatre DENZEL WASHINGTON: Two birds in one night, huh? Oh, God is good. God is g",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-12",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Viola Davis",
+      "identifier": "nm0205626",
+      "work_title": "Fences",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0205626/",
+        "https://www.imdb.com/title/tt2671706/",
+        "https://www.oscars.org/oscars/ceremonies/2017"
+      ],
+      "inspected_url": "https://www.oscars.org/oscars/ceremonies/2017",
+      "source_publisher": "www.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "The 89th Academy Awards | 2017",
+      "supporting_excerpt": "hlights Memorable Moments Image Justin Timberlake performs at the Oscars® Image Viola Davis accepts the Oscar® for Performance by an actress in a supporting role, for her role in “Fences” Image Lin-Manuel Miranda performs at the Oscars® Vie",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-13",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Hans Zimmer",
+      "identifier": "nm0001877",
+      "work_title": "Interstellar",
+      "expected_roles": [
+        "Composer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0001877/",
+        "https://www.imdb.com/title/tt0816692/",
+        "https://www.oscars.org/oscars/ceremonies/2015"
+      ],
+      "inspected_url": "https://www.oscars.org/oscars/ceremonies/2015",
+      "source_publisher": "www.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "The 87th Academy Awards | 2015",
+      "supporting_excerpt": "dre Desplat Nominees The Imitation Game Alexandre Desplat Nominees Interstellar Hans Zimmer Nominees Mr. Turner Gary Yershon Nominees The Theory of Everything Jóhann Jóhannsson Music (Original Song) Winner Selma “Glory” from Selma; Music an",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-14",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "John Williams",
+      "identifier": "nm0002354",
+      "work_title": "Jurassic Park",
+      "expected_roles": [
+        "Composer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0002354/",
+        "https://www.imdb.com/title/tt0107290/",
+        "https://www.universalpicturesathome.com/press-release/jurassic-world-rebirth-press-release"
+      ],
+      "inspected_url": "https://www.universalpicturesathome.com/press-release/jurassic-world-rebirth-press-release",
+      "source_publisher": "www.universalpicturesathome.com",
+      "source_tier": "primary_official",
+      "page_title": "Jurassic World Rebirth Press Release",
+      "supporting_excerpt": "uel Garcia-Rulfo, Ed Skrein Music By: Alexandre Desplat Jurassic Park Theme By: John Williams Costume Designer: Sammy Differ Edited By: Jabez Olssen Production Designer: James Clyne Director of Photography: John Mathieson BSC Executive Prod",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-15",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Roger Deakins",
+      "identifier": "nm0005683",
+      "work_title": "Blade Runner 2049",
+      "expected_roles": [
+        "Cinematographer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0005683/",
+        "https://www.imdb.com/title/tt1856101/",
+        "https://www.oscars.org/oscars/ceremonies/2018"
+      ],
+      "inspected_url": "https://www.oscars.org/oscars/ceremonies/2018",
+      "source_publisher": "www.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "The 90th Academy Awards | 2018",
+      "supporting_excerpt": "Vincent Dorota Kobiela, Hugh Welchman and Ivan Mactaggart Cinematography Winner Blade Runner 2049 Roger A. Deakins Nominees Darkest Hour Bruno Delbonnel Nominees Dunkirk Hoyte van Hoytema Nominees Mudbound Rachel Morrison Nominees The Shape",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-16",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Thelma Schoonmaker",
+      "identifier": "nm0774817",
+      "work_title": "Goodfellas",
+      "expected_roles": [
+        "Editor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0774817/",
+        "https://www.imdb.com/title/tt0099685/",
+        "https://www.metacritic.com/movie/goodfellas/credits/"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/goodfellas/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "Goodfellas credits - Metacritic",
+      "supporting_excerpt": ". Costanzo foley artist Mel Zelniker adr recordist Editing James Y. Kwei editor Thelma Schoonmaker film editor Casting Director Ellen Lewis casting director Production Design Kristi Zea Art Direction Maher Ahmad Set Design Leslie Bloom set ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-19",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Steven Spielberg",
+      "identifier": "nm0000229",
+      "work_title": "Schindler's List",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000229/",
+        "https://www.imdb.com/title/tt0108052/",
+        "https://www.siamzone.com/movie/m/5406",
+        "http://www.filmaffinity.com/es/film656153.html",
+        "http://www.imdb.com/title/tt0108052/",
+        "http://www.cinematografo.it/cinedatabase/film/schindler-s-list---la-lista-di-schindler/29706/",
+        "http://stopklatka.pl/film/lista-schindlera",
+        "http://www.bbfc.co.uk/releases/schindlers-list-1970-3",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=9393.html"
+      ],
+      "inspected_url": "https://www.siamzone.com/movie/m/5406",
+      "source_publisher": "www.siamzone.com",
+      "source_tier": "secondary_database",
+      "page_title": "Schindler's List",
+      "supporting_excerpt": "witz concentration camp by turning his factory into a refuge for them. กำกับโดย Steven Spielberg เขียนโดย Thomas Keneally , Steven Zaillian นำแสดงโดย Liam Neeson ... Oskar Schindler Ben Kingsley ... Itzhak Stern Ralph Fiennes ... Amon Goeth",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-20",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Jordan Peele",
+      "identifier": "nm1443502",
+      "work_title": "Get Out",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm1443502/",
+        "https://www.imdb.com/title/tt5052448/",
+        "https://www.bbfc.co.uk/release/get-out-q29sbgvjdglvbjpwwc0zotu0ntc"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/get-out-q29sbgvjdglvbjpwwc0zotu0ntc",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "on Industry Get Out strong violence, gore, sex references, language Director(s) Jordan Peele Production year 2017 Genre(s) Horror Approx. running minutes 100m Cast Daniel Kaluuya, Allison Williams, Bradley Whitford, Caleb Landry Jones, Step",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-22",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Margo Martindale",
+      "identifier": "nm0553269",
+      "work_title": "The Americans",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0553269/",
+        "https://www.imdb.com/title/tt2149175/",
+        "https://www.tvmaze.com/shows/157/the-americans"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/157/the-americans",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Americans | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='The Americans' (2013-01-30, imdb=tt2149175), person='Margo Martindale', character='Claudia', voice=False",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SP-23",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Guillermo del Toro",
+      "identifier": "nm0868219",
+      "work_title": "Pan's Labyrinth",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0868219/",
+        "https://www.imdb.com/title/tt0457430/",
+        "http://www.bbfc.co.uk/releases/el-laberinto-del-fauno-pans-labyrinth-0",
+        "http://www.cinemarx.ro/filme/Pans-Labyrinth-Labirintul-lui-Pan-53584.html",
+        "http://stopklatka.pl/film/labirynt-fauna"
+      ],
+      "inspected_url": "https://stopklatka.pl/",
+      "source_publisher": "stopklatka.pl",
+      "source_tier": "secondary_database",
+      "page_title": "Stopklatka – Zawsze Cię zatrzyma",
+      "supporting_excerpt": "Stopklatka – Zawsze Cię zatrzyma",
+      "identity_verification": "pass",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "Stored URL http://stopklatka.pl/film/labirynt-fauna redirected to generic homepage https://stopklatka.pl/, and IMDb URLs returned HTTP 202; no accessible page verifies Guillermo del Toro as Director of Pan's Labyrinth."
+    },
+    {
+      "case_id": "SP-24",
+      "primary_category": "screen_professionals",
+      "person_or_work_query": "Kathryn Bigelow",
+      "identifier": "nm0000941",
+      "work_title": "The Hurt Locker",
+      "expected_roles": [
+        "Director"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000941/",
+        "https://www.imdb.com/title/tt0887912/",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=123021.html",
+        "http://stopklatka.pl/film/the-hurt-locker-w-pulapce-wojny",
+        "http://www.imdb.com/title/tt0887912/",
+        "http://www.filmaffinity.com/en/film588031.html",
+        "http://www.adorocinema.com/filmes/filme-123021/"
+      ],
+      "inspected_url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=123021.html",
+      "source_publisher": "www.allocine.fr",
+      "source_tier": "secondary_database",
+      "page_title": "Démineurs - Film 2008 - AlloCiné",
+      "supporting_excerpt": " Top Gun 2 , The Batman Accueil Cinéma Tous les films Films Guerre Démineurs de Kathryn Bigelow Démineurs Accueil News Bandes-annonces Casting Critiques spectateurs Critiques presse Streaming Blu-Ray, DVD Photos Musique Secrets de tournage ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-02",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "J.K. Rowling",
+      "identifier": "nm0746830",
+      "work_title": "Fantastic Beasts and Where to Find Them",
+      "expected_roles": [
+        "Producer",
+        "Writer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0746830/",
+        "https://www.metacritic.com/movie/fantastic-beasts-and-where-to-find-them/credits/",
+        "https://www.jkrowling.com/book/fantastic-beasts-find-screenplay/"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/fantastic-beasts-and-where-to-find-them/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "Fantastic Beasts and Where to Find Them credits - Metacritic",
+      "supporting_excerpt": "Written By J.K. Rowling written by ... J.K. Rowling producer (Metacritic credits)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-04",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "David Bowie",
+      "identifier": "nm0000309",
+      "work_title": "The Prestige",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000309/",
+        "https://www.imdb.com/title/tt0482571/",
+        "http://www.imdb.com/title/tt0482571/fullcredits"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm0000309/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "SC-05",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "Stephen King",
+      "identifier": "nm0000175",
+      "work_title": "Creepshow",
+      "expected_roles": [
+        "Writer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000175/",
+        "https://www.imdb.com/title/tt0083767/",
+        "https://stephenking.com/works/movie/creepshow.html"
+      ],
+      "inspected_url": "https://stephenking.com/works/movie/creepshow.html",
+      "source_publisher": "stephenking.com",
+      "source_tier": "primary_official",
+      "page_title": "Stephen King | Creepshow",
+      "supporting_excerpt": "--> Stephen King | Creepshow Works Upcoming The Author News FAQ The Dark Tower search Works Upcoming The Author News FAQ The Dark Tower search Works Upcoming The Author News FAQ The Da",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-06",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "George R.R. Martin",
+      "identifier": "nm0552333",
+      "work_title": "Game of Thrones",
+      "expected_roles": [
+        "Executive Producer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0552333/",
+        "https://www.imdb.com/title/tt0944947/",
+        "https://www.televisionacademy.com/shows/game-thrones"
+      ],
+      "inspected_url": "https://www.televisionacademy.com/shows/game-thrones",
+      "source_publisher": "www.televisionacademy.com",
+      "source_tier": "primary_official",
+      "page_title": "Game Of Thrones | Emmy Awards and Nominations | Television Academy",
+      "supporting_excerpt": "er Vince Gerardis , Co-Executive Producer Guymon Casady , Co-Executive Producer George R.R. Martin , Co-Executive Producer Bryan Cogman , Co-Executive Producer Chris Newman , Producer Greg Spence , Producer Lisa McAtackney , Producer Duncan",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-09",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "LeBron James",
+      "identifier": "nm1429908",
+      "work_title": "Space Jam: A New Legacy",
+      "expected_roles": [
+        "Producer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm1429908/",
+        "https://www.imdb.com/title/tt3554046/",
+        "https://www.imdb.com/title/tt3554046/fullcredits"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm1429908/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "SC-12",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "Eminem",
+      "identifier": "nm0004896",
+      "work_title": "8 Mile",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0004896/",
+        "https://www.imdb.com/title/tt0298203/",
+        "http://www.bbfc.co.uk/releases/8-mile-2003-3",
+        "http://www.metacritic.com/movie/8-mile",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=41011.html",
+        "http://www.filmaffinity.com/es/film642021.html",
+        "http://www.imdb.com/title/tt0298203/fullcredits"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/8-mile/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "8 Mile Reviews - Metacritic",
+      "supporting_excerpt": "in your country? ExpressVPN Get 3 Extra months free $6.67/mth Top Cast View All Eminem Jimmy Brittany Murphy Alex Kim Basinger Stephanie Mekhi Phifer Future Evan Jones Cheddar Bob Omar Benson Miller Sol George De'Angelo Wilson DJ Iz Eugene ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-13",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "Lin-Manuel Miranda",
+      "identifier": "nm0592135",
+      "work_title": "Encanto",
+      "expected_roles": [
+        "Composer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0592135/",
+        "https://www.imdb.com/title/tt2953050/",
+        "https://www.grammy.com/artists/lin-manuel-miranda/14941/"
+      ],
+      "inspected_url": "https://www.grammy.com/artists/lin-manuel-miranda/14941/",
+      "source_publisher": "www.grammy.com",
+      "source_tier": "primary_official",
+      "page_title": "Lin-Manuel Miranda: Grammy Awards and Nominations",
+      "supporting_excerpt": "Best Song Written For Visual Media - Winner We Don't Talk About Bruno [From Encanto]. Lin-Manuel Miranda, songwriter (Grammy.com)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-14",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "Trent Reznor",
+      "identifier": "nm0722153",
+      "work_title": "The Social Network",
+      "expected_roles": [
+        "Composer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0722153/",
+        "https://www.imdb.com/title/tt1285016/",
+        "https://aaspeechesdb.oscars.org/link/083-15/"
+      ],
+      "inspected_url": "https://aaspeechesdb.oscars.org/link/083-15/",
+      "source_publisher": "aaspeechesdb.oscars.org",
+      "source_tier": "primary_official",
+      "page_title": "Academy Awards Acceptance Speeches - Search Results | Margaret Herrick Library | Academy of Motion Picture Arts & Sciences",
+      "supporting_excerpt": " Awards Category: Music (Original Score) Film Title: The Social Network Winner: Trent Reznor and Atticus Ross Presenter: Hugh Jackman, Nicole Kidman Date & Venue: February 27, 2011; Kodak Theatre TRENT REZNOR: Wow, is this really happening?",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "SC-15",
+      "primary_category": "screen_contributors",
+      "person_or_work_query": "Jonny Greenwood",
+      "identifier": "nm0339351",
+      "work_title": "There Will Be Blood",
+      "expected_roles": [
+        "Composer"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0339351/",
+        "https://www.imdb.com/title/tt0469494/",
+        "https://www.nonesuch.com/journal/jonny-greenwood-there-will-be-blood-soundtrack-vinyl-january-18-nonesuch-2018-12-12"
+      ],
+      "inspected_url": "https://www.nonesuch.com/journal/jonny-greenwood-there-will-be-blood-soundtrack-vinyl-january-18-nonesuch-2018-12-12",
+      "source_publisher": "www.nonesuch.com",
+      "source_tier": "primary_official",
+      "page_title": "Jonny Greenwood's Acclaimed \"There Will Be Blood\" Soundtrack Due on Vinyl January 18 on Nonesuch Records | Nonesuch Records",
+      "supporting_excerpt": "Jonny Greenwood's Acclaimed \"There Will Be Blood\" Soundtrack Due on Vinyl January 18 on Nonesuch Records | Nonesuch Records Skip to main content Subscribe x Email Address submit Th",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "DS-01",
+      "primary_category": "documentary_subjects",
+      "person_or_work_query": "Michael Jordan",
+      "identifier": "nm0003044",
+      "work_title": "The Last Dance",
+      "expected_roles": [
+        "Documentary Subject"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0003044/",
+        "https://www.metacritic.com/tv/the-last-dance/credits/"
+      ],
+      "inspected_url": "https://www.metacritic.com/tv/the-last-dance/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Last Dance credits - Metacritic",
+      "supporting_excerpt": ", 2020 - 2020 Cast & Crew Directed By Jason Hehir 10 Episodes, 2020 - 2020 Cast Michael Jordan Self 10 Episodes, 2020 - 2020 Phil Jackson Self - Bulls Head Coach 1989 - 1998 10 Episodes, 2020 - 2020 Scottie Pippen Self - Bulls Forward 1987 ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "DS-02",
+      "primary_category": "documentary_subjects",
+      "person_or_work_query": "Malala Yousafzai",
+      "identifier": "nm5324796",
+      "work_title": "He Named Me Malala",
+      "expected_roles": [
+        "Documentary Subject"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm5324796/",
+        "http://www.imdb.com/title/tt3065132/fullcredits"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm5324796/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "DS-03",
+      "primary_category": "documentary_subjects",
+      "person_or_work_query": "Greta Thunberg",
+      "identifier": "nm10361418",
+      "work_title": "I Am Greta",
+      "expected_roles": [
+        "Documentary Subject"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm10361418/",
+        "https://www.docnyc.net/film/i-am-greta/"
+      ],
+      "inspected_url": "https://www.docnyc.net/film/i-am-greta/",
+      "source_publisher": "www.docnyc.net",
+      "source_tier": "primary_official",
+      "page_title": "I AM GRETA - DOC NYC",
+      "supporting_excerpt": "ign Up Follow Close Menu I AM GRETA Short List: Features Fight the Power 98 min Greta Thunberg became famous for her viral videos confronting UN leaders over climate change. Swedish filmmaker Nathan Grossman offers a unique view of Greta’s ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "DS-15",
+      "primary_category": "documentary_subjects",
+      "person_or_work_query": "Kurt Cobain",
+      "identifier": "nm0001052",
+      "work_title": "Montage of Heck",
+      "expected_roles": [
+        "Documentary Subject"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0001052/",
+        "https://www.imdb.com/title/tt4229236/",
+        "http://www.imdb.com/title/tt4229236/fullcredits"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm0001052/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "CA-01",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Serena Williams",
+      "identifier": "nm1102987",
+      "work_title": "Glass Onion: A Knives Out Mystery",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm1102987/",
+        "https://www.metacritic.com/movie/glass-onion-a-knives-out-mystery/credits/"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/glass-onion-a-knives-out-mystery/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "Glass Onion: A Knives Out Mystery credits - Metacritic",
+      "supporting_excerpt": " Sondheim Natasha Lyonne Natasha Lyonne Kareem Abdul-Jabbar Kareem Abdul-Jabbar Serena Williams Serena Williams Yo-Yo Ma Yo-Yo Ma Joseph Gordon-Levitt Hourly Dong Adele Franck Claire's Assistant Jacek Czajka Lab Worker Dan Chariton Dr. Pier",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to flagged",
+      "downgrade_reason": "Metacritic credits list 'Serena Williams Serena Williams' (cameo/self appearance), which conflicts with expected_role='Actor' without explicit acting-vs-self role disambiguation."
+    },
+    {
+      "case_id": "CA-02",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Elon Musk",
+      "identifier": "nm1907769",
+      "work_title": "Iron Man 2",
+      "expected_roles": [
+        "Appearance"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm1907769/",
+        "http://www.imdb.com/title/tt1228705/fullcredits"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm1907769/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "CA-03",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Bill Murray",
+      "identifier": "nm0000195",
+      "work_title": "Zombieland",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000195/",
+        "https://www.bbfc.co.uk/release/zombieland-q29sbgvjdglvbjpwwc00mje3nti"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/zombieland-q29sbgvjdglvbjpwwc00mje3nti",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "rror Approx. running minutes 84m Cast Amber Heard, Emma Stone, Jesse Eisenberg, Bill Murray, Abigail Breslin, Woody Harrelson, Mike White, Robert Hatch Posters powered by IMDb ZOMBIELAND Contains strong bloody comic violence and strong lang",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "CA-08",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Kareem Abdul-Jabbar",
+      "identifier": "nm0000717",
+      "work_title": "Airplane!",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000717/",
+        "https://www.imdb.com/title/tt0080339/",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=36184.html",
+        "http://www.imdb.com/title/tt0080339/fullcredits",
+        "http://www.bbfc.co.uk/releases/airplane-1970-1"
+      ],
+      "inspected_url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=36184.html",
+      "source_publisher": "www.allocine.fr",
+      "source_tier": "secondary_database",
+      "page_title": "Y a-t-il un pilote dans l'avion ? - Film 1980 - AlloCiné",
+      "supporting_excerpt": "vid Zucker , Jim Abrahams , Jerry Zucker | Par Jim Abrahams , David Zucker Avec Kareem Abdul-Jabbar , Leslie Nielsen , Peter Graves Titre original Airplane! Spectateurs 3,3 8393 notes, 306 critiques Mes amis -- Streaming VOD Ajouter à une c",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "CA-14",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Neil Patrick Harris",
+      "identifier": "nm0000439",
+      "work_title": "Harold & Kumar Go to White Castle",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000439/",
+        "https://www.imdb.com/title/tt0366551/",
+        "http://www.allocine.fr/film/fichefilm_gen_cfilm=57313.html",
+        "http://www.imdb.com/title/tt0366551/fullcredits",
+        "http://www.filmaffinity.com/en/film942038.html"
+      ],
+      "inspected_url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=57313.html",
+      "source_publisher": "www.allocine.fr",
+      "source_tier": "secondary_database",
+      "page_title": "Harold & Kumar Chassent Le Burger - Film 2004 - AlloCiné",
+      "supporting_excerpt": "actrices John Cho Rôle : Harold Kal Penn Rôle : Kumar Paula Garces Rôle : Maria Neil Patrick Harris Rôle : Neil Patrick Harris Casting complet et équipe technique Critiques Spectateurs : ils ont aimé Meilleures critiques les plus utiles Cee",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "CA-15",
+      "primary_category": "cameos_appearances",
+      "person_or_work_query": "Matt Damon",
+      "identifier": "nm0000354",
+      "work_title": "EuroTrip",
+      "expected_roles": [
+        "Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000354/",
+        "https://www.imdb.com/title/tt0356150/",
+        "https://www.metacritic.com/movie/eurotrip/credits/"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/eurotrip/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "EuroTrip credits - Metacritic",
+      "supporting_excerpt": " Mrs. Thomas Nial Iskhakov Bert Michelle Trachtenberg Jenny Travis Wester Jamie Matt Damon Donny Lustra Donny's Band J. Adams Guitars - Lustra Christopher Baird Vocals - Lustra Nicholas J.M. Cloutman Bass - Lustra Bruce Fulford Drums - Lust",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-01",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Tom Hanks",
+      "identifier": "nm0000158",
+      "work_title": "Toy Story",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000158/",
+        "https://www.metacritic.com/movie/toy-story/credits/",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/17/04/92/14/2017049214/2017049214.pdf"
+      ],
+      "inspected_url": "https://www.metacritic.com/movie/toy-story/credits/",
+      "source_publisher": "www.metacritic.com",
+      "source_tier": "secondary_database",
+      "page_title": "Toy Story credits - Metacritic",
+      "supporting_excerpt": "reenplay by Robert Lence story supervisor Susan E. Levin story coordinator Cast Tom Hanks Woody Tim Allen Buzz Lightyear Don Rickles Mr. Potato Head Jim Varney Slinky Dog Wallace Shawn Rex John Ratzenberger Hamm Annie Potts Bo Peep John Mor",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to flagged",
+      "downgrade_reason": "Metacritic credits list 'Cast Tom Hanks Woody' without explicitly stating 'Voice' (Voice Actor vs Actor), and the Library of Congress PDF could not be parsed in-session."
+    },
+    {
+      "case_id": "VA-04",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Tara Strong",
+      "identifier": "nm0152839",
+      "work_title": "The Powerpuff Girls",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0152839/",
+        "https://www.imdb.com/title/tt0175058/",
+        "https://www.tvmaze.com/shows/1955/the-powerpuff-girls"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/1955/the-powerpuff-girls",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Powerpuff Girls | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='The Powerpuff Girls' (1998-11-18, imdb=tt0175058), person='Tara Strong', character='Bubbles', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-05",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Kevin Conroy",
+      "identifier": "nm0175834",
+      "work_title": "Batman: The Animated Series",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0175834/",
+        "https://www.imdb.com/title/tt0103359/",
+        "https://www.tvmaze.com/shows/757/batman-the-animated-series"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/757/batman-the-animated-series",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Batman: The Animated Series | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Batman: The Animated Series' (1992-09-05, imdb=tt0103359), person='Kevin Conroy', character='Batman', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-06",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Mark Hamill",
+      "identifier": "nm0000434",
+      "work_title": "Batman: The Animated Series",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0000434/",
+        "https://www.imdb.com/title/tt0103359/",
+        "https://www.tvmaze.com/shows/757/batman-the-animated-series"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/757/batman-the-animated-series",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Batman: The Animated Series | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Batman: The Animated Series' (1992-09-05, imdb=tt0103359), person='Mark Hamill', character='The Joker', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-07",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Nancy Cartwright",
+      "identifier": "nm0004813",
+      "work_title": "The Simpsons",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0004813/",
+        "https://www.imdb.com/title/tt0096697/",
+        "https://www.tvmaze.com/shows/83/the-simpsons"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/83/the-simpsons",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Simpsons | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='The Simpsons' (1989-12-17, imdb=tt0096697), person='Nancy Cartwright', character='Bart Simpson', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-08",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Dan Castellaneta",
+      "identifier": "nm0144657",
+      "work_title": "The Simpsons",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0144657/",
+        "https://www.imdb.com/title/tt0096697/",
+        "https://www.tvmaze.com/shows/83/the-simpsons"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/83/the-simpsons",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Simpsons | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='The Simpsons' (1989-12-17, imdb=tt0096697), person='Dan Castellaneta', character='Homer Simpson', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-10",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Phil LaMarr",
+      "identifier": "nm0482851",
+      "work_title": "Futurama",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0482851/",
+        "https://www.imdb.com/title/tt0149460/",
+        "https://www.tvmaze.com/shows/538/futurama"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/538/futurama",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Futurama | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Futurama' (1999-03-28, imdb=tt0149460), person='Phil LaMarr', character='Hermes Conrad', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "VA-11",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Grey DeLisle",
+      "identifier": "nm0217221",
+      "work_title": "Avatar: The Last Airbender",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0217221/",
+        "https://www.imdb.com/title/tt0417299/",
+        "https://www.imdb.com/title/tt0417299/fullcredits#cast"
+      ],
+      "inspected_url": "https://www.imdb.com/name/nm0217221/",
+      "source_publisher": "www.imdb.com",
+      "source_tier": "secondary_database",
+      "page_title": "[HTTP 202]",
+      "supporting_excerpt": "[UNAVAILABLE - HTTP 202]",
+      "identity_verification": "fail",
+      "work_verification": "fail",
+      "role_verification": "fail",
+      "independence_assessment": "independent",
+      "decision": "downgrade to unverified",
+      "downgrade_reason": "All stored evidence URLs are IMDb pages returning HTTP 202 WAF challenge; content could not be retrieved or inspected."
+    },
+    {
+      "case_id": "VA-15",
+      "primary_category": "voice_actors",
+      "person_or_work_query": "Masako Nozawa",
+      "identifier": "nm0637586",
+      "work_title": "Dragon Ball Z",
+      "expected_roles": [
+        "Voice Actor"
+      ],
+      "evidence_urls": [
+        "https://www.imdb.com/name/nm0637586/",
+        "https://www.imdb.com/title/tt0121220/",
+        "https://www.tvmaze.com/shows/2103/dragon-ball-z"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/2103/dragon-ball-z",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Dragon Ball Z | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Dragon Ball Z' (1989-04-26, imdb=tt0121220), person='Masako Nozawa', character='Son Gohan', voice=True",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-01",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Parasite",
+      "identifier": "tt6751668",
+      "work_title": "Parasite",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt6751668/",
+        "https://www.bbfc.co.uk/release/parasite-q29sbgvjdglvbjpwwc00otg4ndq"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/parasite-q29sbgvjdglvbjpwwc00otg4ndq",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Parasite strong bloody violence, language, sex, sex references Director(s) Bong Joon-ho Production year 2019 Genre(s) Comedy, Thriller Approx. running minutes 1",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-02",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Spirited Away",
+      "identifier": "tt0245429",
+      "work_title": "Spirited Away",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0245429/",
+        "https://www.bbfc.co.uk/release/spirited-away-q29sbgvjdglvbjpwwc0zndk3mja"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/spirited-away-q29sbgvjdglvbjpwwc0zndk3mja",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Spirited Away mild threat, scary scenes, injury detail Director(s) Hayao Miyazaki Production year 2001 Release date 26/12/2024 Genre(s) Adventure, Animation, Fa",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-03",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Interstellar",
+      "identifier": "tt0816692",
+      "work_title": "Interstellar",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0816692/",
+        "https://www.bbfc.co.uk/release/interstellar-q29sbgvjdglvbjpwwc0zode4nzi"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/interstellar-q29sbgvjdglvbjpwwc0zode4nzi",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Interstellar infrequent strong language, moderate threat, violence Director(s) Christopher Nolan Production year 2014 Genre(s) Adventure, Drama, Sci-fi Approx. ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-04",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Diriliş: Ertuğrul",
+      "identifier": "tt4320258",
+      "work_title": "Diriliş: Ertuğrul",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt4320258/",
+        "https://www.tvmaze.com/shows/11834/dirilis-ertugrul"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/11834/dirilis-ertugrul",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Diriliş Ertuğrul | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Diriliş Ertuğrul' (2014-12-10, imdb=tt4320258)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-05",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Once Upon a Time in Anatolia",
+      "identifier": "tt1827487",
+      "work_title": "Once Upon a Time in Anatolia",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt1827487/",
+        "https://www.festival-cannes.com/en/f/bir-zamanlar-anadolu-da/"
+      ],
+      "inspected_url": "https://www.festival-cannes.com/en/f/bir-zamanlar-anadolu-da/",
+      "source_publisher": "www.festival-cannes.com",
+      "source_tier": "primary_official",
+      "page_title": "BIR ZAMANLAR ANADOLU'DA (ONCE UPON A TIME IN ANATOLIA) - Festival de Cannes",
+      "supporting_excerpt": "BIR ZAMANLAR ANADOLU'DA (ONCE UPON A TIME IN ANATOLIA) - Festival de Cannes Go to the main navigation Go to the content Go to search Festival de Cannes Festival de Cannes OFFICIAL SELECTION CINÉMA DE DEMAI",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-06",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Winter Sleep",
+      "identifier": "tt2758880",
+      "work_title": "Winter Sleep",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt2758880/",
+        "https://www.festival-cannes.com/en/f/winter-sleep/"
+      ],
+      "inspected_url": "https://www.festival-cannes.com/en/f/winter-sleep/",
+      "source_publisher": "www.festival-cannes.com",
+      "source_tier": "primary_official",
+      "page_title": "WINTER SLEEP - Festival de Cannes",
+      "supporting_excerpt": "WINTER SLEEP - Festival de Cannes Go to the main navigation Go to the content Go to search Festival de Cannes Festival de Cannes OFFICIAL SELECTION CINÉMA DE DEMAIN MARCHÉ DU FILM ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-10",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Squid Game",
+      "identifier": "tt10919420",
+      "work_title": "Squid Game",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt10919420/",
+        "https://www.tvmaze.com/shows/43687/squid-game"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/43687/squid-game",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Squid Game | TVmaze API",
+      "supporting_excerpt": "TVMaze API: show='Squid Game' (2021-09-17, imdb=tt10919420)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-11",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Oldboy",
+      "identifier": "tt0364569",
+      "work_title": "Oldboy",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0364569/",
+        "https://www.festival-cannes.com/en/f/old-boy/"
+      ],
+      "inspected_url": "https://www.festival-cannes.com/en/f/old-boy/",
+      "source_publisher": "www.festival-cannes.com",
+      "source_tier": "primary_official",
+      "page_title": "OLD BOY - Festival de Cannes",
+      "supporting_excerpt": "OLD BOY - Festival de Cannes (https://www.festival-cannes.com/en/f/old-boy/)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-13",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "3 Idiots",
+      "identifier": "tt1187043",
+      "work_title": "3 Idiots",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt1187043/",
+        "https://www.bbfc.co.uk/release/3-idiots-q29sbgvjdglvbjpwwc00mjixnzk"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/3-idiots-q29sbgvjdglvbjpwwc00mjixnzk",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry 3 Idiots Contains two suicide scenes and moderate injury detail Director(s) Rajkumar Hirani Production year 2009 Genre(s) Romance, Comedy Approx. running minute",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-14",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "RRR",
+      "identifier": "tt8178634",
+      "work_title": "RRR",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt8178634/",
+        "https://www.bbfc.co.uk/release/rrr-q29sbgvjdglvbjpwwc0xmdaxnjc3"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/rrr-q29sbgvjdglvbjpwwc0xmdaxnjc3",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry RRR strong bloody violence Director(s) SS Rajamouli Production year 2021 Release date 24/03/2022 Genre(s) Action, Drama Approx. running minutes 181m Cast N.T. R",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-15",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Sacred Games",
+      "identifier": "tt6077448",
+      "work_title": "Sacred Games",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt6077448/",
+        "https://www.tvmaze.com/shows/18197/sacred-games"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/18197/sacred-games",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Sacred Games | TVmaze",
+      "supporting_excerpt": "TVMaze API: show='Sacred Games' (2018-07-06, imdb=tt6077448)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-19",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Attack on Titan",
+      "identifier": "tt2560140",
+      "work_title": "Attack on Titan",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt2560140/",
+        "https://www.tvmaze.com/shows/919/attack-on-titan"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/919/attack-on-titan",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Attack on Titan | TVmaze API",
+      "supporting_excerpt": "TVMaze API: show='Attack on Titan' (2013-04-07, imdb=tt2560140)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-20",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Seven Samurai",
+      "identifier": "tt0047478",
+      "work_title": "Seven Samurai",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0047478/",
+        "https://www.bbfc.co.uk/release/seven-samurai-q29sbgvjdglvbjpwwc00otg4ody"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/seven-samurai-q29sbgvjdglvbjpwwc00otg4ody",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Seven Samurai moderate violence Director(s) Akira Kurosawa Production year 1954 Release date 26/02/2020 Genre(s) Action, Drama Approx. running minutes 207m Cast",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-24",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Al Hayba",
+      "identifier": "tt7035576",
+      "work_title": "Al Hayba",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt7035576/",
+        "https://www.tvmaze.com/shows/39374/al-hayba"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/39374/al-hayba",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Al Hayba | TVmaze API",
+      "supporting_excerpt": "TVMaze API: show='Al Hayba' (2017-05-27, imdb=tt7035576)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-27",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Breaking Bad",
+      "identifier": "tt0903747",
+      "work_title": "Breaking Bad",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0903747/",
+        "https://www.tvmaze.com/shows/169/breaking-bad"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/169/breaking-bad",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "Breaking Bad | TVmaze API",
+      "supporting_excerpt": "TVMaze API: show='Breaking Bad' (2008-01-20, imdb=tt0903747)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-28",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Dune",
+      "identifier": "tt1160419",
+      "work_title": "Dune",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt1160419/",
+        "https://www.bbfc.co.uk/release/dune-q29sbgvjdglvbjpwwc00otg2odm"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/dune-q29sbgvjdglvbjpwwc00otg2odm",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Dune moderate violence, threat, bloody images Watch Trailer Search Film Times Director(s) Denis Villeneuve Production year 2020 Genre(s) Action, Drama, Fantasy ",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-29",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "The Office",
+      "identifier": "tt0386676",
+      "work_title": "The Office",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0386676/",
+        "https://www.tvmaze.com/shows/526/the-office"
+      ],
+      "inspected_url": "https://www.tvmaze.com/shows/526/the-office",
+      "source_publisher": "www.tvmaze.com",
+      "source_tier": "secondary_database",
+      "page_title": "The Office | TVmaze API",
+      "supporting_excerpt": "TVMaze API: show='The Office' (2005-03-24, imdb=tt0386676)",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    },
+    {
+      "case_id": "IN-30",
+      "primary_category": "international_coverage",
+      "person_or_work_query": "Crash",
+      "identifier": "tt0375679",
+      "work_title": "Crash",
+      "expected_roles": [],
+      "evidence_urls": [
+        "https://www.imdb.com/title/tt0375679/",
+        "https://www.bbfc.co.uk/release/crash-q29sbgvjdglvbjpwwc00mdg1ntq"
+      ],
+      "inspected_url": "https://www.bbfc.co.uk/release/crash-q29sbgvjdglvbjpwwc00mdg1ntq",
+      "source_publisher": "www.bbfc.co.uk",
+      "source_tier": "institutional_catalog",
+      "page_title": "BBFC | BBFC",
+      "supporting_excerpt": "n Top results - press enter for full list About News Parents Education Industry Crash Contains strong language and moderate violence Director(s) Paul Haggis Production year 2004 Genre(s) Drama Approx. running minutes 108m Cast Sandra Bulloc",
+      "identity_verification": "pass",
+      "work_verification": "pass",
+      "role_verification": "pass",
+      "independence_assessment": "independent",
+      "decision": "retain verified",
+      "downgrade_reason": null
+    }
+  ]
+}

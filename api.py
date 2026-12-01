@@ -4,8 +4,8 @@ from flask import Flask, request, jsonify, redirect, render_template_string
 from flask_cors import CORS 
 from engine import ACTX
 from MZ_SZ import MediaEngine # Ensure the file is named MZ_SZ.py
-import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from actx.cache import CacheManager
 
 app = Flask(__name__)
 CORS(app) 
@@ -117,18 +117,95 @@ def build_openapi_spec():
             },
             "/api/person/{person_id}/imdb": {
                 "get": {
-                    "summary": "Redirect to IMDb profile for a person",
+                    "summary": "Get IMDb profile or redirect for a person",
                     "parameters": [
                         {
                             "name": "person_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        },
+                        {
+                            "name": "redirect",
+                            "in": "query",
+                            "required": False,
+                            "schema": {"type": "boolean"}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "IMDb profile metadata and URL"},
+                        "302": {"description": "Redirect to IMDb when requested"},
+                        "404": {"description": "IMDb profile not available"}
+                    }
+                }
+            },
+            "/api/tv/{series_id}": {
+                "get": {
+                    "summary": "Get TV series details and season summary list",
+                    "parameters": [
+                        {
+                            "name": "series_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "string"},
+                            "description": "TMDb ID or IMDb ID (e.g. tt0903747 or 1396)"
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "TV series metadata and season list"},
+                        "404": {"description": "TV series not found"}
+                    }
+                }
+            },
+            "/api/tv/{series_id}/season/{season_number}": {
+                "get": {
+                    "summary": "Get TV season metadata and complete episode list",
+                    "parameters": [
+                        {
+                            "name": "series_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        },
+                        {
+                            "name": "season_number",
                             "in": "path",
                             "required": True,
                             "schema": {"type": "integer"}
                         }
                     ],
                     "responses": {
-                        "302": {"description": "Redirect to IMDb"},
-                        "404": {"description": "IMDb profile not available"}
+                        "200": {"description": "Season metadata and complete episode list"},
+                        "404": {"description": "Season not found"}
+                    }
+                }
+            },
+            "/api/tv/{series_id}/season/{season_number}/episode/{episode_number}": {
+                "get": {
+                    "summary": "Get single TV episode details",
+                    "parameters": [
+                        {
+                            "name": "series_id",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "string"}
+                        },
+                        {
+                            "name": "season_number",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "integer"}
+                        },
+                        {
+                            "name": "episode_number",
+                            "in": "path",
+                            "required": True,
+                            "schema": {"type": "integer"}
+                        }
+                    ],
+                    "responses": {
+                        "200": {"description": "Single episode details"},
+                        "404": {"description": "Episode not found"}
                     }
                 }
             }
@@ -138,6 +215,7 @@ def build_openapi_spec():
 # Initializing global engine instances for caching
 engine = ACTX()
 media_engine = MediaEngine()
+universal_cache = CacheManager(strategy="both", ttl=3600)
 
 @app.route('/api/search', methods=['GET'])
 def web_search():
@@ -170,7 +248,10 @@ def api_meta():
             "/api/search/media",
             "/api/search/universal",
             "/api/movie/<movie_id>",
-            "/api/person/<person_id>/imdb"
+            "/api/person/<person_id>/imdb",
+            "/api/tv/<series_id>",
+            "/api/tv/<series_id>/season/<season_number>",
+            "/api/tv/<series_id>/season/<season_number>/episode/<episode_number>"
         ]
     }), 200
 
@@ -234,15 +315,28 @@ def universal_search():
     if not query:
         return jsonify({"error": "Missing query"}), 400
 
-    # Execute search across all engines in parallel to reduce total latency.
-    search_jobs = {
+    cache_key = f"universal:{query.strip().lower()}"
+    cached = universal_cache.get(cache_key)
+    if cached:
+        return jsonify(cached), 200
+
+    # When TMDb key is active, /search/multi tells us which entity types exist in 1 call
+    # so we only dispatch searches for matching types.
+    matched_types = engine.detect_multi_types(query)
+
+    all_jobs = {
         "person": lambda: engine.search_actor(query),
         "movie": lambda: media_engine.search_media(query, "movie"),
-        "tv": lambda: media_engine.search_media(query, "tv")
+        "tv": lambda: media_engine.search_media(query, "tv"),
     }
+    if matched_types:
+        search_jobs = {k: v for k, v in all_jobs.items() if k in matched_types}
+        results = {k: None for k in all_jobs if k not in matched_types}
+    else:
+        search_jobs = all_jobs
+        results = {}
 
-    results = {}
-    with ThreadPoolExecutor(max_workers=3) as executor:
+    with ThreadPoolExecutor(max_workers=len(search_jobs)) as executor:
         futures = {executor.submit(job): key for key, job in search_jobs.items()}
         for future in as_completed(futures):
             key = futures[future]
@@ -251,27 +345,58 @@ def universal_search():
             except Exception as e:
                 results[key] = {"error": str(e)}
 
+    has_error = any(isinstance(v, dict) and "error" in v for v in results.values())
+    has_data = any(isinstance(v, dict) for v in results.values())
+    if not has_error and has_data:
+        universal_cache.set(cache_key, results)
+
     return jsonify(results), 200
 
-@app.route('/api/movie/<int:movie_id>', methods=['GET'])
+@app.route('/api/movie/<movie_id>', methods=['GET'])
 def get_movie_info(movie_id):
     details = engine.get_movie_details(movie_id)
     return jsonify(details), 200
 
-@app.route('/api/person/<int:person_id>/imdb', methods=['GET'])
+@app.route('/api/person/<person_id>/imdb', methods=['GET'])
 def get_person_imdb(person_id):
     try:
-        response = requests.get(
-            f"{engine.BASE_URL}/person/{person_id}/external_ids",
-            params={"api_key": engine.api_key},
-            timeout=6
-        ).json()
-
-        imdb_id = response.get('imdb_id')
-        if imdb_id:
-            return redirect(f"https://www.imdb.com/name/{imdb_id}/", code=302)
+        result = engine.get_person_imdb(person_id)
+        if result and isinstance(result, dict) and result.get("imdb_id"):
+            if request.args.get('redirect', '').lower() in ('1', 'true', 'yes'):
+                return redirect(result['imdb_url'], code=302)
+            return jsonify(result), 200
 
         return jsonify({"error": "IMDb profile not available"}), 404
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+@app.route('/api/tv/<series_id>', methods=['GET'])
+def get_tv_series(series_id):
+    try:
+        result = media_engine.get_tv_series(series_id)
+        if result:
+            return jsonify(result), 200
+        return jsonify({"error": "TV series not found"}), 404
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+@app.route('/api/tv/<series_id>/season/<int:season_number>', methods=['GET'])
+def get_tv_season(series_id, season_number):
+    try:
+        result = media_engine.get_tv_season(series_id, season_number=season_number)
+        if result and result.get("episodes"):
+            return jsonify(result), 200
+        return jsonify({"error": f"Season {season_number} not found"}), 404
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+@app.route('/api/tv/<series_id>/season/<int:season_number>/episode/<int:episode_number>', methods=['GET'])
+def get_tv_episode(series_id, season_number, episode_number):
+    try:
+        result = media_engine.get_tv_episode(series_id, season_number=season_number, episode_number=episode_number)
+        if result:
+            return jsonify(result), 200
+        return jsonify({"error": f"Episode {episode_number} of season {season_number} not found"}), 404
     except Exception as e:
         return jsonify({"error": str(e)}), 500
 

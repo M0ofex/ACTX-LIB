@@ -1,0 +1,161 @@
+{
+  "phase": "7.4",
+  "target_count": 9,
+  "records": [
+    {
+      "case_id": "SP-23",
+      "primary_category": "screen_professionals",
+      "query": "Guillermo del Toro",
+      "work_title": "Pan's Labyrinth",
+      "expected_role": "Director",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.bbfc.co.uk/release/pans-labyrinth-q29sbgvjdglvbjpwwc00mtuzota"
+      ],
+      "source_tier": "institutional_catalog",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Director(s) Guillermo del Toro Production year 2005 Genre(s) Drama, Fantasy, Horror (BBFC)",
+      "notes": "BBFC catalog explicitly verifies Guillermo del Toro as Director of Pan's Labyrinth (2005)."
+    },
+    {
+      "case_id": "SC-04",
+      "primary_category": "screen_contributors",
+      "query": "David Bowie",
+      "work_title": "The Prestige",
+      "expected_role": "Actor",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.metacritic.com/movie/the-prestige/credits/"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Cast ... David Bowie Tesla (Metacritic credits)",
+      "notes": "Metacritic full credits verify David Bowie as Actor (Tesla) in The Prestige."
+    },
+    {
+      "case_id": "SC-09",
+      "primary_category": "screen_contributors",
+      "query": "LeBron James",
+      "work_title": "Space Jam: A New Legacy",
+      "expected_role": "Producer",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.rottentomatoes.com/m/space_jam_a_new_legacy"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Director Malcolm D. Lee Producer Ryan Coogler , LeBron James , Maverick Carter , Duncan Henderson (Rotten Tomatoes)",
+      "notes": "Rotten Tomatoes credits explicitly verify LeBron James as Producer on Space Jam: A New Legacy."
+    },
+    {
+      "case_id": "DS-02",
+      "primary_category": "documentary_subjects",
+      "query": "Malala Yousafzai",
+      "work_title": "He Named Me Malala",
+      "expected_role": "Documentary Subject",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.bbfc.co.uk/release/he-named-me-malala-q29sbgvjdglvbjpwwc0zotk4nji"
+      ],
+      "source_tier": "institutional_catalog",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "He Named Me Malala ... Director(s) Davis Guggenheim Production year 2015 Genre(s) Documentary ... Cast Malala Yousafzai (BBFC)",
+      "notes": "BBFC catalog verifies He Named Me Malala (2015) as a Documentary featuring Malala Yousafzai as Documentary Subject."
+    },
+    {
+      "case_id": "DS-15",
+      "primary_category": "documentary_subjects",
+      "query": "Kurt Cobain",
+      "work_title": "Montage of Heck",
+      "expected_role": "Documentary Subject",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.rottentomatoes.com/m/kurt_cobain_montage_of_heck_2015",
+        "https://www.bbfc.co.uk/release/cobain-montage-of-heck-q29sbgvjdglvbjpwwc0zotc2mdu"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Kurt Cobain: Montage of Heck 2015 2h 12m Documentary (Rotten Tomatoes); Cobain: Montage Of Heck ... Genre(s) Documentary (BBFC)",
+      "notes": "Rotten Tomatoes and BBFC verify Kurt Cobain as Documentary Subject of Montage of Heck (2015)."
+    },
+    {
+      "case_id": "CA-01",
+      "primary_category": "cameos_appearances",
+      "query": "Serena Williams",
+      "work_title": "Glass Onion: A Knives Out Mystery",
+      "expected_role": "Actor",
+      "decision": "preserved_flagged",
+      "new_evidence_level": "flagged",
+      "new_ground_truth_status": "flagged",
+      "evidence_urls": [
+        "https://www.metacritic.com/movie/glass-onion-a-knives-out-mystery/credits/"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Cast ... Serena Williams Serena Williams (Metacritic credits)",
+      "notes": "Confirmed cameo as herself (Self/Appearance), not an acting character; preserved as flagged because expected_role='Actor' is not changed."
+    },
+    {
+      "case_id": "CA-02",
+      "primary_category": "cameos_appearances",
+      "query": "Elon Musk",
+      "work_title": "Iron Man 2",
+      "expected_role": "Appearance",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.metacritic.com/movie/iron-man-2/credits/"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Cast ... Elon Musk Elon Musk (Metacritic credits)",
+      "notes": "Metacritic full credits verify Elon Musk's cameo Appearance as himself in Iron Man 2."
+    },
+    {
+      "case_id": "VA-01",
+      "primary_category": "voice_actors",
+      "query": "Tom Hanks",
+      "work_title": "Toy Story",
+      "expected_role": "Voice Actor",
+      "decision": "preserved_flagged",
+      "new_evidence_level": "flagged",
+      "new_ground_truth_status": "flagged",
+      "evidence_urls": [
+        "https://www.metacritic.com/movie/toy-story/credits/",
+        "https://www.rottentomatoes.com/m/toy_story"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "Cast Tom Hanks Woody (Metacritic); Woody (Tom Hanks) (Rotten Tomatoes) — neither explicitly states 'voice'",
+      "notes": "Accessible HTML pages list Tom Hanks in Cast without explicit 'Voice' label, and LoC PDF could not be parsed in-session; preserved as flagged."
+    },
+    {
+      "case_id": "VA-11",
+      "primary_category": "voice_actors",
+      "query": "Grey DeLisle",
+      "work_title": "Avatar: The Last Airbender",
+      "expected_role": "Voice Actor",
+      "decision": "recovered",
+      "new_evidence_level": "verified_independent",
+      "new_ground_truth_status": "verified",
+      "evidence_urls": [
+        "https://www.tvmaze.com/shows/555/avatar-the-last-airbender"
+      ],
+      "source_tier": "secondary_database",
+      "independence_assessment": "independent",
+      "supporting_excerpt": "TVMaze API: show='Avatar: The Last Airbender' (imdb=tt0417299), person='Grey DeLisle', character='Azula', voice=True",
+      "notes": "TVMaze API cast record (voice=True) verifies Grey DeLisle as Voice Actor (Azula) in Avatar: The Last Airbender."
+    }
+  ]
+}

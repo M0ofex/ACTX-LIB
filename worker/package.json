@@ -1,0 +1,24 @@
+{
+  "name": "actx-edge-scraper",
+  "version": "1.0.0",
+  "description": "Intelligent edge cache and resilient scraper worker for ACTX",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cloudflare-worker",
+    "edge-scraping",
+    "edge-cache",
+    "actx"
+  ],
+  "author": "ACTX Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240923.0",
+    "typescript": "^5.5.4",
+    "wrangler": "^3.78.10"
+  }
+}

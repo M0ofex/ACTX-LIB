@@ -3,6 +3,10 @@ import CONFIG from './config.js';
 // Now use it anywhere
 const API_BASE_URL = CONFIG.API_BASE_URL;
 let searchHistory = JSON.parse(localStorage.getItem('actx_history') || '[]');
+const SEARCH_CACHE_TTL_MS = 30 * 60 * 1000;
+const searchCache = new Map();
+let activeSearchController = null;
+let activeSearchSeq = 0;
 let worksData = [];
 let currentCastList = [];
 let castExpanded = false;
@@ -70,49 +74,154 @@ function autoSearch(name) {
     fetchData();
 }
 
+function pickBestResult(data, query) {
+    const q = query.trim().toLowerCase();
+    const candidates = [];
+
+    if (data.person && !data.person.error) {
+        const p = data.person;
+        const nameMatch = (p.name || '').trim().toLowerCase() === q ? 50 : 0;
+        const hasWorks = Array.isArray(p.works) && p.works.length > 0 ? 40 : 0;
+        const hasIds = (p.imdb_id || p.tmdb_id) ? 20 : 0;
+        const hasBio = (p.birthday && p.birthday !== 'N/A') ? 10 : 0;
+        candidates.push({ kind: 'person', payload: p, score: nameMatch + hasWorks + hasIds + hasBio });
+    }
+
+    for (const kind of ['movie', 'tv']) {
+        const m = data[kind];
+        if (m && !m.error) {
+            const titleMatch = (m.title || '').trim().toLowerCase() === q ? 60 : 0;
+            const hasCast = Array.isArray(m.cast) && m.cast.length > 0 ? 25 : 0;
+            const hasOverview = m.overview ? 15 : 0;
+            const hasRating = m.rating > 0 ? 10 : 0;
+            candidates.push({ kind, payload: m, score: titleMatch + hasCast + hasOverview + hasRating });
+        }
+    }
+
+    candidates.sort((a, b) => b.score - a.score);
+    return candidates[0] || null;
+}
+
+function getCachedSearch(key, ttlMs = SEARCH_CACHE_TTL_MS) {
+    const now = Date.now();
+    const memEntry = searchCache.get(key);
+    if (memEntry) {
+        if (now - memEntry.ts <= ttlMs) return memEntry.data;
+        searchCache.delete(key);
+        try { sessionStorage.removeItem(`actx_q:${key}`); } catch {}
+    }
+
+    try {
+        const storageKey = `actx_q:${key}`;
+        const raw = sessionStorage.getItem(storageKey);
+        if (!raw) return null;
+
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object' || typeof parsed.ts !== 'number' || !('data' in parsed)) {
+            sessionStorage.removeItem(storageKey);
+            return null;
+        }
+        if (now - parsed.ts > ttlMs) {
+            sessionStorage.removeItem(storageKey);
+            return null;
+        }
+
+        searchCache.set(key, parsed);
+        return parsed.data;
+    } catch {
+        try { sessionStorage.removeItem(`actx_q:${key}`); } catch {}
+        return null;
+    }
+}
+
+function setCachedSearch(key, data) {
+    const entry = { ts: Date.now(), data };
+    searchCache.set(key, entry);
+    try { sessionStorage.setItem(`actx_q:${key}`, JSON.stringify(entry)); } catch {}
+}
+
 async function fetchData() {
-    const query = document.getElementById('actorInput').value;
+    const query = document.getElementById('actorInput').value.trim();
     const errorDisplay = document.getElementById('error-display');
     if (!query) return;
 
+    const requestSeq = ++activeSearchSeq;
+    if (activeSearchController) {
+        activeSearchController.abort();
+        activeSearchController = null;
+    }
+
     errorDisplay.style.display = 'none';
-    document.getElementById('result').style.display = 'none';
+    const cacheKey = query.toLowerCase();
+    const cached = getCachedSearch(cacheKey);
+    if (cached) {
+        const best = pickBestResult(cached, query);
+        if (best) {
+            best.kind === 'person' ? renderPerson(best.payload) : renderMedia(best.payload, best.kind);
+            document.getElementById('loader').style.display = 'none';
+            document.getElementById('result').style.display = 'flex';
+            return;
+        }
+    }
+
     document.getElementById('loader').style.display = 'block';
 
-    try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 10000); 
+    const controller = new AbortController();
+    activeSearchController = controller;
+    let timedOut = false;
+    const timeoutId = setTimeout(() => {
+        timedOut = true;
+        controller.abort();
+    }, 10000);
 
+    try {
         const res = await fetch(`${API_BASE_URL}/api/search/universal?query=${encodeURIComponent(query)}`, {
             signal: controller.signal
         });
-        
+
         clearTimeout(timeoutId);
-        const data = await res.json();
-        
-        if (data.person && !data.person.error) {
-            renderPerson(data.person);
-        } else if (data.movie && !data.movie.error) {
-            renderMedia(data.movie, 'movie');
-        } else if (data.tv && !data.tv.error) {
-            renderMedia(data.tv, 'tv');
-        } else {
-            throw new Error("EMPTY_DATA");
+        if (requestSeq !== activeSearchSeq) return;
+        if (!res.ok) {
+            throw new Error(`HTTP_${res.status}`);
         }
+
+        const data = await res.json();
+        if (requestSeq !== activeSearchSeq) return;
+
+        const best = pickBestResult(data, query);
+        if (!best) {
+            throw new Error("EMPTY_DATA");
+        } else if (best.kind === 'person') {
+            renderPerson(best.payload);
+        } else {
+            renderMedia(best.payload, best.kind);
+        }
+        setCachedSearch(cacheKey, data);
 
         document.getElementById('loader').style.display = 'none';
         document.getElementById('result').style.display = 'flex';
 
-    } catch(e) { 
+    } catch (e) {
+        clearTimeout(timeoutId);
+        if (requestSeq !== activeSearchSeq || (e.name === 'AbortError' && !timedOut)) {
+            return;
+        }
+
         document.getElementById('loader').style.display = 'none';
         errorDisplay.style.display = 'block';
-        
-        if (e.name === 'AbortError' || e.message.includes('Failed to fetch')) {
+
+        if (timedOut || e.message.includes('Failed to fetch')) {
             errorDisplay.innerText = "🚨 Error: Server unreachable.";
         } else if (e.message === "EMPTY_DATA") {
             errorDisplay.innerText = "🔍 No records found.";
+        } else if (e.message.startsWith("HTTP_")) {
+            errorDisplay.innerText = `⚠️ Server error (${e.message.replace('HTTP_', '')}).`;
         } else {
             errorDisplay.innerText = "⚠️ Unexpected error.";
+        }
+    } finally {
+        if (activeSearchController === controller) {
+            activeSearchController = null;
         }
     }
 }
@@ -128,10 +237,10 @@ function renderPerson(data) {
     document.getElementById('lbl-3').innerHTML = '<i class="fas fa-video"></i> Director:';
     document.getElementById('lbl-4').innerHTML = '<i class="fas fa-hourglass-half"></i> Duration:';
 
-    worksData = data.works;
+    worksData = Array.isArray(data.works) ? data.works : [];
     const worksContainer = document.getElementById('p-works');
     
-    worksContainer.innerHTML = data.works.map((m, i) => {
+    worksContainer.innerHTML = worksData.map((m, i) => {
         const initial = m.title ? m.title.charAt(0).toUpperCase() : '?';
         const fallbackSrc = `https://via.placeholder.com/105x155/1e293b/00d2ff?text=${initial}`;
         return `
@@ -157,14 +266,14 @@ function renderMedia(data, type) {
     document.getElementById('p-img').src = data.poster || 'https://via.placeholder.com/220x320';
     document.getElementById('p-name').innerText = data.title;
     
-    const releaseDateObj = new Date(data.release_date);
-    const isReleased = data.status === "Released" || releaseDateObj <= new Date();
+    const releaseDateObj = data.release_date ? new Date(data.release_date) : null;
+    const isReleased = data.status === "Released" || (releaseDateObj && !Number.isNaN(releaseDateObj.getTime()) && releaseDateObj <= new Date());
     const releaseLabel = isReleased ? "Released:" : "Expected:";
     const formattedReleaseDate = formatDisplayDate(data.release_date);
     
-    document.getElementById('p-bio').innerHTML = `<b>${releaseLabel}</b> ${formattedReleaseDate}<br>Genres: ${data.genres.join(', ')}`;
+    document.getElementById('p-bio').innerHTML = `<b>${releaseLabel}</b> ${formattedReleaseDate}<br>Genres: ${formatList(data.genres)}`;
     document.getElementById('section-title').innerText = "OVERVIEW";
-    document.getElementById('p-works').innerHTML = `<p class="overview-text">${data.overview.trim()}</p>`;
+    document.getElementById('p-works').innerHTML = `<p class="overview-text">${(data.overview || 'No overview available.').trim()}</p>`;
     
     const panel = document.getElementById('detailPanel');
     panel.style.display = 'block';
@@ -183,8 +292,8 @@ function renderMedia(data, type) {
         '<i class="fas fa-layer-group"></i> Seasons:';
 
     document.getElementById('m-char').innerText = data.director || data.creator || 'N/A';
-    document.getElementById('m-rel').innerText = data.status;
-    document.getElementById('m-dir').innerText = type === 'movie' ? `${data.runtime} min` : data.episodes_count;
+    document.getElementById('m-rel').innerText = data.status ?? 'N/A';
+    document.getElementById('m-dir').innerText = type === 'movie' ? `${data.runtime || 0} min` : (data.episodes_count ?? 0);
 
     if (type === 'movie') {
         document.getElementById('m-dur').innerText = data.budget > 0 
@@ -194,7 +303,7 @@ function renderMedia(data, type) {
         document.getElementById('m-dur').innerText = data.seasons_count;
     }
 
-    document.getElementById('m-rate').innerText = data.rating;
+    document.getElementById('m-rate').innerText = data.rating ?? 'N/A';
     document.getElementById('m-writ').innerText = data.writer || "N/A";
     document.getElementById('m-country').innerText = formatList(data.production_countries);
     document.getElementById('m-company').innerText = formatList(data.production_companies);
@@ -210,7 +319,7 @@ function toggleCast() {
         grid.style.display = 'grid';
         castExpanded = true;
         grid.innerHTML = currentCastList.map(member => `
-            <a class="cast-item" href="${API_BASE_URL}/api/person/${member.id}/imdb" target="_blank" rel="noopener noreferrer" title="Open IMDb profile">
+            <a class="cast-item" href="${API_BASE_URL}/api/person/${member.id}/imdb?redirect=true" target="_blank" rel="noopener noreferrer" title="Open IMDb profile">
                 <img class="cast-photo" src="${member.image || 'https://via.placeholder.com/120x170/1e293b/94a3b8?text=No+Photo'}" alt="${member.name}">
                 <span class="cast-name">${member.name}</span>
                 <span class="cast-role">${member.role || 'N/A'}</span>
