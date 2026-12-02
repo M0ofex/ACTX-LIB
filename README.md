@@ -53,8 +53,8 @@ Create a `.env` file based on `.env.example` and set:
 ## 📋 Roadmap
 
 ```bash
-[ ] Wikipedia Integration: Fallback mechanism for missing posters and localized bios.
-[ ] Unified Data Scheme: Standardizing data models across multiple sources (TMDB, IMDB, Wiki).
+[ ✔ ] Wikipedia Integration: Fallback mechanism for missing posters and localized bios.
+[ ✔ ] Unified Data Scheme: Standardizing data models across multiple sources (TMDB, IMDB, Wiki).
 [ ] Plugin Architecture: Enabling community-driven scrapers for niche databases.
 [ ] AI-Ready API: Optimizing data structures for seamless LLM grounding.
 ```
